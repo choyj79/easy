@@ -19,7 +19,7 @@ images/         로고(logo-mark.png 헤더용, logo-original.png 원본), 학�
 ## 내용 바꾸기
 
 - 학원 이름, 주소, 전화번호, 강사 소개, 시간표는 모두 `index.html`에 있습니다. `OO`로 표시된 곳이 임시 내용입니다.
-- 지도는 `index.html`의 `iframe` 주소에서 `q=` 뒤를 학원 주소로 바꾸면 됩니다.
+- 지도는 `index.html`의 `iframe` 주소 `q=` 뒤 위도,경도로 위치를 정합니다.
 - 색상은 `css/style.css` 맨 위 `:root`의 `--primary`(검정), `--accent`(노랑) 값을 바꾸면 전체가 바뀝니다. 로고 색에 맞췄습니다.
 
 ## 진행 계획
