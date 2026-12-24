@@ -5,11 +5,19 @@
 ## 폴더 구조
 
 ```
-index.html      홍보 페이지 (학원소개, 강사진, 수업시간표, 오시는 길, 상담신청)
-login.html      로그인 페이지 (2단계에서 연결 예정)
-css/style.css   전체 스타일
-js/main.js      모바일 메뉴, 시간표 탭, 상담신청 폼
-images/         로고(logo-mark.png 헤더용, logo-original.png 원본), 학원 사진 등
+index.html         홈 (메인 배너 + 메뉴 바로가기)
+about.html         학원소개
+courses.html       교육과정
+setuk.html         세특·내신대비
+certificates.html  자격증·대회
+teachers.html      강사진
+schedule.html      수업시간표
+location.html      오시는 길
+consult.html       상담신청
+login.html         로그인 (2단계에서 연결 예정)
+css/style.css      전체 스타일
+js/main.js         모바일 메뉴, 시간표 탭, 상담신청 폼
+images/            로고 등
 ```
 
 ## 내 컴퓨터에서 보기
@@ -18,8 +26,8 @@ images/         로고(logo-mark.png 헤더용, logo-original.png 원본), 학�
 
 ## 내용 바꾸기
 
-- 학원 이름, 주소, 전화번호, 강사 소개, 시간표는 모두 `index.html`에 있습니다. `OO`로 표시된 곳이 임시 내용입니다.
-- 지도는 `index.html`의 `iframe` 주소 `q=` 뒤 위도,경도로 위치를 정합니다.
+- 각 화면 내용은 해당 html 파일에 있습니다. 상단 메뉴와 하단 정보는 모든 html 파일에 똑같이 들어 있으니, 바꿀 때는 전부 같이 바꿔 주세요. `OO`로 표시된 곳이 임시 내용입니다.
+- 지도는 `location.html`의 `iframe` 주소 `q=` 뒤 위도,경도로 위치를 정합니다.
 - 색상은 `css/style.css` 맨 위 `:root`의 `--primary`(검정), `--accent`(노랑) 값을 바꾸면 전체가 바뀝니다. 로고 색에 맞췄습니다.
 
 ## 진행 계획

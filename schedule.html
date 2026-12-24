@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>수업시간표 | 이지코딩학원</title>
+  <meta name="description" content="이지코딩학원 소개, 강사진, 수업시간표, 오시는 길, 상담신청 안내">
+  <link rel="icon" href="images/logo-mark.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="images/logo-mark.png" alt="" class="logo-img">
+        <span class="logo-text">이지코딩학원</span>
+      </a>
+      <button class="menu-toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav">
+        <a href="about.html">학원소개</a>
+        <a href="courses.html">교육과정</a>
+        <a href="setuk.html">세특·내신</a>
+        <a href="certificates.html">자격증</a>
+        <a href="teachers.html">강사진</a>
+        <a href="schedule.html" class="active" aria-current="page">시간표</a>
+        <a href="location.html">오시는 길</a>
+        <a href="consult.html" class="btn btn-small">상담신청</a>
+        <a href="login.html" class="nav-login">로그인</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">SCHEDULE</p>
+        <h1>수업시간표</h1>
+        <p>학년을 선택하면 해당 시간표를 볼 수 있습니다.</p>
+      </div>
+    </section>
+
+    <section class="section page-section" id="schedule">
+      <div class="container">
+        <div class="tabs" role="tablist" aria-label="학년 선택">
+          <button class="tab active" role="tab" aria-selected="true" data-target="elementary">초등부</button>
+          <button class="tab" role="tab" aria-selected="false" data-target="middle">중등부</button>
+          <button class="tab" role="tab" aria-selected="false" data-target="high">고등부</button>
+        </div>
+
+        <div class="table-wrap tab-panel active" id="elementary" role="tabpanel">
+          <table class="schedule-table">
+            <thead>
+              <tr><th>시간</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>15:00 - 16:20</td><td class="c-block">스크래치</td><td class="c-maker">로봇코딩</td><td class="c-block">스크래치</td><td class="c-maker">로봇코딩</td><td class="c-block">엔트리</td></tr>
+              <tr><td>16:30 - 17:50</td><td class="c-block">엔트리</td><td class="c-py">파이썬 입문</td><td class="c-block">엔트리</td><td class="c-py">파이썬 입문</td><td class="c-project">프로젝트</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="table-wrap tab-panel" id="middle" role="tabpanel" hidden>
+          <table class="schedule-table">
+            <thead>
+              <tr><th>시간</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>17:00 - 18:30</td><td class="c-py">파이썬 기초</td><td class="c-web">웹 만들기</td><td class="c-py">파이썬 기초</td><td class="c-web">웹 만들기</td><td class="c-project">프로젝트</td></tr>
+              <tr><td>18:40 - 20:10</td><td class="c-algo">알고리즘</td><td class="c-ai">AI 바이브코딩</td><td class="c-algo">알고리즘</td><td class="c-ai">AI 바이브코딩</td><td class="c-data">데이터분석</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="table-wrap tab-panel" id="high" role="tabpanel" hidden>
+          <table class="schedule-table">
+            <thead>
+              <tr><th>시간</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>18:00 - 19:50</td><td class="c-algo">자료구조</td><td class="c-data">데이터분석</td><td class="c-algo">자료구조</td><td class="c-data">데이터분석</td><td class="c-project">세특·내신</td></tr>
+              <tr><td>20:00 - 21:50</td><td class="c-algo">정보올림피아드</td><td class="c-ai">AI 바이브코딩</td><td class="c-algo">정보올림피아드</td><td class="c-ai">AI 바이브코딩</td><td>자율실습</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <!-- TODO(관리자 기능): 나중에 관리자 페이지에서 시간표를 체크하면 이 표가 자동으로 바뀌도록 연결 -->
+        <p class="note">※ 토요일은 자격증 특강, 세특·내신대비, 보충 수업이 진행됩니다. 시간표는 학기마다 바뀔 수 있습니다.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="images/logo-mark.png" alt="" class="footer-logo-img">
+        <div>
+          <p class="footer-logo">이지코딩학원</p>
+          <p>경기 김포시 고촌읍 수기로 109 캐슬힐빌딩 406호 · 0507-1373-2645</p>
+          <p>학원등록번호 제0000호 · 대표 OOO</p>
+        </div>
+      </div>
+      <p class="copyright">© <span id="year"></span> 이지코딩학원. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
